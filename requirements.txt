@@ -1,6 +1,6 @@
 # lxml also has this constraint in inmanta-dev-dependencies
 lxml==6.2.1
-ncclient==0.7.1
+ncclient==0.7.2
 pyang==2.7.1
 # pytest is dev-deps as well 
 requests==2.34.2
